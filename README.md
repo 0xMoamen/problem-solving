@@ -17,7 +17,7 @@ The problems are organized into the following categories:
 | **[CodeForces](organized/CodeForces)** | 21 | Problems from CodeForces platform (div3, gym contests, div3_2236) |
 | **[Dp](organized/Dp)** | 4 | Dynamic programming (Fibonacci, Grid Traveler, canSum, howSum) |
 | **[Graphs](organized/Graphs)** | 3 | Graph theory and network topology problems |
-| **[Icpc Training](organized/Icpc Training)** | 12 | ICPC training bracket sequence problems |
+| **[Icpc Training](organized/Icpc%20Training)** | 12 | ICPC training bracket sequence problems (note: folder has space in name) |
 | **[Math](organized/Math)** | 8 | Mathematical computations and number theory |
 | **[PsSources](organized/PsSources)** | 6 | Problem-solving reference handbooks and PDFs |
 | **[USACO](organized/USACO)** | 24 | USA Computing Olympiad problems |
@@ -97,7 +97,7 @@ python BeautifulYear.py
 - **Total Problems**: 299
 - **C++ Files**: ~200
 - **Python Files**: 13
-- **Executables**: 150+ compiled binaries
+- **Source files only**: All problems include source code; compiled executables have been removed for repository cleanliness
 - **Categories**: 12
 - **Platforms**: CodeForces, USACO, VJudge, ICPC Training
 - **Date Organized**: December 2026
