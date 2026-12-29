@@ -17,7 +17,7 @@ The problems are organized into the following categories:
 | **[CodeForces](organized/CodeForces)** | 21 | Problems from CodeForces platform (div3, gym contests, div3_2236) |
 | **[Dp](organized/Dp)** | 4 | Dynamic programming (Fibonacci, Grid Traveler, canSum, howSum) |
 | **[Graphs](organized/Graphs)** | 3 | Graph theory and network topology problems |
-| **[Icpc Training](organized/Icpc Training)** | 12 | ICPC training bracket sequence problems |
+| **[Icpc Training](organized/icpc Training)** | 12 | ICPC training bracket sequence problems |
 | **[Math](organized/Math)** | 8 | Mathematical computations and number theory |
 | **[PsSources](organized/PsSources)** | 6 | Problem-solving reference handbooks and PDFs |
 | **[USACO](organized/USACO)** | 24 | USA Computing Olympiad problems |
