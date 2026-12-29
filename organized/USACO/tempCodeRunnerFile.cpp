@@ -1,0 +1,1 @@
+    result.resize(result.length()-3);
