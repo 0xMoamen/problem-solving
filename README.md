@@ -17,6 +17,7 @@ The problems are organized into the following categories:
 | **[CodeForces](organized/CodeForces)** | 21 | Problems from CodeForces platform (div3, gym contests, div3_2236) |
 | **[Dp](organized/Dp)** | 4 | Dynamic programming (Fibonacci, Grid Traveler, canSum, howSum) |
 | **[Graphs](organized/Graphs)** | 3 | Graph theory and network topology problems |
+<<<<<<< HEAD
 | **[Icpc Training](organized/Icpc%20Training)** | 12 | ICPC training bracket sequence problems (note: folder has space in name) |
 | **[Math](organized/Math)** | 8 | Mathematical computations and number theory |
 | **[PsSources](organized/PsSources)** | 6 | Problem-solving reference handbooks and PDFs |
@@ -88,7 +89,7 @@ python BeautifulYear.py
 ### Searching
 - Browse by category in the `organized/` directory
 - Problems follow consistent naming conventions
-- Executable files (`.exe`) are also available for many C++ solutions
+- Source code only: All problems include source code; compiled executables were removed for repository cleanliness
 
 ---
 
@@ -108,7 +109,7 @@ python BeautifulYear.py
 
 - Files were organized from a raw collection into categorized directories
 - Problem filenames with special characters were cleaned (e.g., commas replaced with underscores)
-- Both source code and executables are preserved
+- Source code preserved; compiled executables removed for repository cleanliness
 - Reference PDF handbooks included in `PsSources/`
 - Easy/Python problems separated for beginner accessibility
 
